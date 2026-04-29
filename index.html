@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samui Restaurant Support</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #334155;
+    transform: scale(1.05);
+}
+
+.section {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    background: #1e293b;
+    border-radius: 10px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background: #22c55e;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+</style>
+
+<script>
+function openSection(id) {
+    document.querySelectorAll('.section').forEach(sec => sec.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+Samui Restaurant Support System
+</header>
+
+<div class="container">
+
+<div class="grid">
+
+<div class="card" onclick="openSection('documents')">📄 Documents</div>
+<div class="card" onclick="openSection('stock')">📦 Stock Sheets</div>
+<div class="card" onclick="openSection('maintenance')">🛠 Maintenance</div>
+<div class="card" onclick="openSection('purchase')">🛒 Purchase</div>
+<div class="card" onclick="openSection('wifi')">📶 WiFi</div>
+<div class="card" onclick="openSection('pos')">💳 POS</div>
+<div class="card" onclick="openSection('menu')">🍽 Menu</div>
+<div class="card" onclick="openSection('onlineMenu')">📱 Online Menu</div>
+<div class="card" onclick="openSection('payment')">💰 Payment</div>
+
+</div>
+
+<!-- Sections -->
+
+<div id="documents" class="section">
+<h2>Documents</h2>
+<p>Upload and manage restaurant documents.</p>
+<button onclick="alert('Feature coming soon')">Upload</button>
+</div>
+
+<div id="stock" class="section">
+<h2>Stock Sheets</h2>
+<p>Track daily inventory and stock usage.</p>
+<button onclick="alert('Feature coming soon')">Add Stock</button>
+</div>
+
+<div id="maintenance" class="section">
+<h2>Maintenance</h2>
+<p>Report and fix equipment issues.</p>
+<button onclick="alert('Feature coming soon')">Report Issue</button>
+</div>
+
+<div id="purchase" class="section">
+<h2>Purchase</h2>
+<p>Manage supplier purchases and orders.</p>
+<button onclick="alert('Feature coming soon')">Add Purchase</button>
+</div>
+
+<div id="wifi" class="section">
+<h2>WiFi</h2>
+<p>Manage WiFi setup and troubleshooting.</p>
+<button onclick="alert('Feature coming soon')">Check WiFi</button>
+</div>
+
+<div id="pos" class="section">
+<h2>POS System</h2>
+<p>Fix POS issues and manage system setup.</p>
+<button onclick="alert('Feature coming soon')">Fix POS</button>
+</div>
+
+<div id="menu" class="section">
+<h2>Menu</h2>
+<p>Update and manage restaurant menu.</p>
+<button onclick="alert('Feature coming soon')">Edit Menu</button>
+</div>
+
+<div id="onlineMenu" class="section">
+<h2>Online Menu</h2>
+<p>Create QR code and digital menu.</p>
+<button onclick="alert('Feature coming soon')">Generate QR</button>
+</div>
+
+<div id="payment" class="section">
+<h2>Payment</h2>
+<p>Manage payment systems and QR payment.</p>
+<button onclick="alert('Feature coming soon')">Setup Payment</button>
+</div>
+
+</div>
+
+</body>
+  </html>
